@@ -35,7 +35,16 @@ The first time you play, the game uses Spanish if your system is in Spanish, and
 
 - 64-bit Windows 10 or 11 with DirectX 11 or 12, or 64-bit Linux (Ubuntu 22.04, Linux Mint 21, Debian 12, Fedora 35, or later; glibc 2.34 minimum) with OpenGL 4.5 or Vulkan.
 - Xbox-style controller, or keyboard and mouse.
-- Tested on Linux with an NVIDIA RTX 2060 at 1920 × 1080. If it runs slowly, lower the quality in Settings.
+
+| | Minimum (estimated) | Recommended |
+|---|---|---|
+| Target | 30 FPS, Low quality, 1280 × 720 | 60 FPS, High quality, 1920 × 1080 |
+| Processor | 4 cores at 3 GHz, such as Intel Core i5-4460 or AMD Ryzen 3 1200 | Intel Core i7-9700F |
+| Memory | 8 GB | 16 GB |
+| Graphics | NVIDIA GTX 1050 Ti or AMD RX 560 | NVIDIA RTX 2060, 6 GB |
+| Storage | 1 GB | 1 GB |
+
+We measured the game on Linux with the recommended processor and graphics card. The minimum specs are calculated from those measurements and have not been tested on such a computer yet. If the game runs slowly, lower the quality in Settings.
 
 ## License and privacy
 
